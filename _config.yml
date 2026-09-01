@@ -12,7 +12,7 @@ site_theme               : "default" # Currently available options are "default"
 title                    : "Juan Llavador Peralt" # TODO: Appears in the browser tab and site header.
 title_separator          : "-"
 name                     : &name "Juan Llavador Peralt"
-description              : &description "PhD candidate in economics at IIES, Stockholm University" # TODO: Update your one-line tagline.
+description              : &description "Research Economist at Banco de Portugal"
 url                      : https://juanlla.github.io # TODO: Update if you use a custom domain.
 baseurl                  : "" # TODO: Leave blank for user.github.io sites; set to "/subpath" otherwise.
 repository               : "juanlla/juanlla.github.io" # TODO: GitHub repo in username/repo format.
@@ -23,11 +23,13 @@ header_logo              : "/images/logo.png" # Logo displayed left of the top n
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png" # TODO: Replace with the filename of your profile photo stored in `images/`.
-  location         : "Stockholm, Sweden" # TODO: Update with your city and country.
-  employer         : #"IIES, Stockholm University" # TODO: Update with your current affiliation.
+  name             : *name
+  avatar           : "profile-600.jpg"
+  bio              : "Research Economist at Banco de Portugal"
+  location         : "Lisbon, Portugal"
+  employer         : "Banco de Portugal"
   uri              : # TODO: Personal or departmental homepage URL.
-  email            : "juan.llavadorperalt@iies.su.se" # TODO: Replace with your contact email or remove.
+  email            : # Email is displayed in obfuscated form on the homepage.
 
   # Academic websites
   academia         : # URL
@@ -89,7 +91,7 @@ publication_category:
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
-future                   : true
+future                   : false
 read_more                : "disabled" # if enabled, adds "Read more" links to excerpts
 talkmap_link             : false      #change to true to add link to talkmap on talks page
 comments:
@@ -149,7 +151,7 @@ social:
 
 # Analytics
 analytics:
-  provider               :  "false" # false (default), "google", "google-universal", "google-analytics-4", "custom"
+  provider               : false # false (default), "google", "google-universal", "google-analytics-4", "custom"
   google:
     tracking_id          :
 
@@ -160,6 +162,7 @@ include:
   - _pages
   - files
 exclude:
+  - CONTRIBUTING.md
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
@@ -174,7 +177,9 @@ exclude:
   - Capfile
   - config
   - Dockerfile
+  - docker-compose.yaml
   - Gemfile
+  - Gemfile.lock
   - Gruntfile.js
   - gulpfile.js
   - LICENSE
@@ -182,8 +187,24 @@ exclude:
   - log
   - node_modules
   - package.json*
+  - package-lock.json
   - Rakefile
   - README
+  - markdown_generator
+  - scripts
+  - talkmap
+  - talkmap.ipynb
+  - talkmap.py
+  - talkmap_out.ipynb
+  - files/bibtex1.bib
+  - files/paper2.pdf
+  - files/paper3.pdf
+  - files/slides1.pdf
+  - files/slides2.pdf
+  - files/slides3.pdf
+  - images/profile.jpeg
+  - images/profile.png
+  - images/profile_far.png
   - tmp
   - vendor
 keep_files:
