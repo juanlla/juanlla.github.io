@@ -27,7 +27,7 @@ Working Papers
 ### The Granular Drag on Growth (Job Market Paper)
 
 
-<a href="/files/Juan-Llavador-The-Granular-Drag-on-Growth.pdf" target="_blank" rel="noopener">PDF</a>
+<a href="/files/Juan-Llavador-The-Granular-Drag-on-Growth.pdf" target="_blank" rel="noopener">PDF</a> *(Submitted)*
 
 
 ### Inflation Persistence and a New Phillips Curve, 2025
